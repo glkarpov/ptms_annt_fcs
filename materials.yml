@@ -9,3 +9,9 @@
   section: Основы вероятности
   lectures: /lectures/lecture_3.pdf
   notes: /notes/lec_3_notes.pdf
+
+- title: Полная вероятность. Формула Байеса.
+  number: 4
+  section: Основы вероятности
+  lectures: /lectures/lecture_4.pdf
+  notes: /notes/lec_4_notes.pdf
