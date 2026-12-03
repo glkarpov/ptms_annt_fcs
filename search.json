@@ -4,21 +4,14 @@
     "href": "program.html",
     "title": "Lectures",
     "section": "",
-    "text": "📄 Slides • 📝 Notes\n    \n    Вероятностное пространство. Классическая, комбинаторная вероятность.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Условная вероятность. Независимость событий.\n\nNo matching items"
+    "text": "📄 Slides • 📝 Notes\n    \n    Вероятностное пространство. Классическая, комбинаторная вероятность.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Условная вероятность. Независимость событий.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Полная вероятность. Формула Байеса.\n\nNo matching items"
   },
   {
     "objectID": "program.html#lectures",
     "href": "program.html#lectures",
     "title": "Lectures",
     "section": "",
-    "text": "📄 Slides • 📝 Notes\n    \n    Вероятностное пространство. Классическая, комбинаторная вероятность.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Условная вероятность. Независимость событий.\n\nNo matching items"
-  },
-  {
-    "objectID": "homework.html",
-    "href": "homework.html",
-    "title": "Problem sets",
-    "section": "",
-    "text": "No matching items"
+    "text": "📄 Slides • 📝 Notes\n    \n    Вероятностное пространство. Классическая, комбинаторная вероятность.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Условная вероятность. Независимость событий.\n\n    \n    \n        📄 Slides • 📝 Notes\n    \n    Полная вероятность. Формула Байеса.\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -26,5 +19,12 @@
     "title": "Probability Theory and Mathematical Statistics",
     "section": "",
     "text": "Lectures\nProblem sets"
+  },
+  {
+    "objectID": "homework.html",
+    "href": "homework.html",
+    "title": "Problem sets",
+    "section": "",
+    "text": "No matching items"
   }
 ]
